@@ -1,0 +1,73 @@
+<!--tables.html-->
+<doctype html>
+    <html>
+        <head>
+            <meta charset = "utf-8">
+            <title> HTML Tables 101</title>
+        </head>
+
+        <body> 
+            <header>
+                <h1> HTML Tables 101 </h1>
+            </header>
+            <main>
+                <section id = "simple-table">
+                    <h2> Simple table </h2>
+                    <table border = "1" cellspacing = "5" cellpadding = "5"> 
+                        <thead>
+                            <tr>
+                                <th> AdmNo </th>
+                                <th> Name </th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td> 1234 </td>
+                                <td> Jeremy </td>
+                            </tr>
+                            <tr>
+                                <td> 5678 </td>
+                                <td> Okumu </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </section>
+                <section id = "course-table">
+                    <h2> Course Table (a bit interesting) </h2>
+                    <table border = "2" cellspacing = "4">
+                        <thead> 
+                            <tr>
+                                <th> Semester </th>
+                                <th> BBIT I   </th>
+                                <th> BBIT II  </th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td rowspan = "3">1</td>
+                                <td> Prog </td>
+                                <td> WAD </td>
+                            </tr> 
+                            <tr> 
+                                <td> DB </td>
+                                <td> OOP 2 </td>
+                            </tr>
+                            <tr> 
+                                <td> Ethics </td>
+                                <td> Data Structures </td>
+                            </tr>
+                            <tr>
+                                <td> 2 </td>
+                                <td colspan = "2"> Attachment </td>  
+                            </tr>
+                        </tbody>
+                        <tfoot>
+                            <tr> 
+                                <td> Check AMS for more information</td> 
+                            </tr> 
+                        </tfoot>
+                    </table>
+                </section>
+            </main>
+        </body>
+    </html>
