@@ -1,0 +1,102 @@
+<!--forms.html-->
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset = "utf-8">
+        <title> HTML Forms 101 </title>
+    </head>
+    <body>
+
+        <section id = "simple-form">
+            <h2> Simple Form </h2>
+            <!-- Form - receiving user input-->
+             <form>
+                <!-- input text-->
+
+                 <label>Username</label>
+                 <input type = "text" name = "username">
+
+                 <!--textarea-->
+                 <label>Opinion</label>
+                 <textarea name = "opinion">
+                 </textarea>
+                 <!--submit input (button)-->
+                 <input type = "submit" value = "Submit Form">
+
+             </form>
+
+        </section> 
+
+        <section id = "Registration">
+
+            <h2> Registration Form </h2>
+            <form id = "reg-form" name = "reg-form"
+            method = "get" action = "post.php">
+
+            <div class = "form-group">
+                <label id = "fname">First Name</label>
+                <input type = "text" name = "fname" id = "fname">
+            </div>
+            
+            <div class = "form-group">
+                <label id = "lname">Last Name</label>
+                <input type = "text" name = "lname" id = "lname">
+            </div>
+
+            <div class = "form-group">
+                <label id = "email">Email</label>
+                <input type = "text" name = "email" id = "email">
+            </div>
+
+            <div class = "form-group">
+                <label id = "national-id">National Id</label>
+                <input type = "number" name = "national-id" id = "national-id">
+            </div>
+
+            <div class = "form-group">
+
+                <label id = "gender" >Gender </label>
+                <input type = "radio" value = "0" > Male
+                <br>
+                <input type = "radio" value = "1" > Female
+
+            </div>
+
+            <div class = "form-group">
+
+                <label id = "age" > Age </label>
+                <input type = "radio" value = "0" > Under 18
+                <br>
+                <input type = "radio" value = "1" > Above 18
+
+            </div>
+
+            <div class = "form-group">
+
+                <label id = "participant-type" > Participant Type </label>
+                <input type = "radio" name = "participant-type" value = "0" > Spectator
+                <br>
+                <input type = "radio" name = "participant-type" value = "1" > Racer
+
+            </div>
+
+            <div class = "form-group">
+                
+                <label id = "snacks" > Post Race Snacks </label>
+                <input type = "checkbox" name = "snacks[]" value = "watermelon" > Watermelon
+                <br>
+                <input type = "checkbox" name = "snacks[]" value = "banana" > Banana
+
+            </div>
+            
+            <div class = "form-group">
+
+                <input type = "submit" name = "submit" value = "Submit">
+                <input type = "reset"  name = "reset" value = "Clear">
+
+            </div>
+            
+            </form>
+        </section>   
+    </body>
+</html>
