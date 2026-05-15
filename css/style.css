@@ -135,3 +135,55 @@ header > b{
    letter-spacing: 2px;
    font-size: 0.95em;/*relative to parent's font size*/
 } 
+
+nav {
+
+   margin-top: 10px;
+
+}
+
+/*what selector is this?*/
+nav ul {
+
+   list-style: none;
+   padding: 0; /*top, bottom, left, right*/
+   margin: 0; /*all margins*/ 
+
+   /*change the display elements to flex*/
+   display: flex;
+   justify-content: center;
+   gap: 10px;
+}
+
+/*What selector is this?*/
+/*Instead of using this, what other way couldwe select the tag given our elementsin index.htm*/
+nav ul li a {
+   color: var(--col-bg-deep);
+   text-decoration: none;
+   font-size: 1.1em; 
+   letter-spacing: 2px;
+   text-transform:  uppercase;
+
+   /*What regions do each of the four padding areas have
+   padding-top?
+   padding-bottom?
+   padding-right?
+   padding-left?
+   */
+
+   padding: 8px 18px;
+   border: 1px solid var(--col-cyan-light);
+
+   /*long hand border rule*/
+   border-width : 1px;
+   border-style: solid;
+   border-color: var(--col-cyan-light);
+   border-radius: 8px;
+}
+
+/*pseudo-class selectors :hover, :root*/
+
+nav ul li a:hover {
+   background-color: var(--col-cyan);
+   border-color: var(--col-pink-soft);
+}
