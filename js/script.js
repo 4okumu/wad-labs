@@ -105,3 +105,78 @@ console.log("The area is: ", area2);
 
 let area3 = calculateArea(8, 3);    
 console.log("The area is: ", area3);
+
+//JavaScript Arrays
+//1. Array definition
+//ordered
+//zero-indexed
+//10 - index 0, 25 - index 1, ...
+const scores = [10, 25, 7, 42, 18];
+//10
+scores[0];
+console.log(scores[0]);//10
+console.log(scores[3]);//42
+console.log(scores[4]);//18
+console.log(scores[1]);//25
+console.log(scores[2]);//7
+
+let governors  = [
+    "Johnson Sakaja",
+    "Cecily Mbarire",
+    "Ann Waiguru",
+    "Anyang' Nyongo"
+]; 
+
+console.log(governors[0]);//JS
+console.log(governors[3]);//AN
+//n-d arrays
+// (2d)
+let senators = [
+    [1, "Mohammed Faki", "ODM"],
+    [2, "Issa Juma", "ODM"],
+    [3, "Steward Madzayo", "ODM"]
+];
+//print out Mohammed Faki
+console.log(senators[0][1]);//Mohammed Faki
+console.log(senators[0][2]);//ODM
+//print out Issa Juma
+console.log(senators[1][1]);//Issa Juma
+console.log(senators[1][2]);//ODM
+//print out Stweard Madzayo
+console.log(senators[2][1]);//Steward Madzayo
+console.log(senators[2][2]);//ODM
+
+//3D
+let sample_3d = [
+    ["one",
+        ["two"]
+    ],
+    ["three",
+        ["four"]
+    ],
+];
+
+//size or length of an array
+//Kenya has b governors
+console.log('Kenya has ', governors.length, 
+    ' governors');
+//Kenya has c senators
+console.log('Kenya has ', senators.length, 
+    ' senators');
+
+// map
+let double_scores = scores.map(score => score * 2);
+console.log(double_scores);
+// filter (get scores above 30)
+let scores_above_30 = scores.filter(score => score > 30);
+console.log(scores_above_30);
+
+//loop
+governors.forEach(function(governor){
+    console.log(governor);
+});
+
+senators.forEach(function(senator_array){
+    console.log(senator_array[1]); //names
+
+});
