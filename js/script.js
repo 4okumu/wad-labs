@@ -180,3 +180,89 @@ senators.forEach(function(senator_array){
     console.log(senator_array[1]); //names
 
 });
+
+//@TODD: Objects
+let studentObject = {
+    name: "Fidel Omondi",
+    "admission number": 1,
+    course: "BBIT",
+    group: "2B",
+    gender: "Male",
+    fees_paid: true,
+    unit: "Web Application Development",
+    attendance: 20, //number of hours attended in the unit so far 
+    updateAttendance: function(){
+        this.attendance = this.attendance + 1;
+    },
+    clubs: [
+        'sumg', 'drama', 'aisec', 'mental health club'
+    ]
+}
+
+//access
+console.log(studentObject.name);//the dot notation
+console.log(studentObject["admission number"]);//the square brackets notation
+console.log(studentObject["unit"]);
+//ERROR -> studentObject.admission number <- ERROR
+console.log(studentObject);
+
+//function call within an object
+studentObject.updateAttendance(); //adds 1 to the attendance property
+studentObject.updateAttendance(); //adds 1 to the attendance property
+studentObject.updateAttendance(); //adds 1 to the attendance property
+studentObject.updateAttendance(); //adds 1 to the attendance property
+console.log(studentObject.attendance); //24
+
+//loop
+
+//keys of an object
+let studentObjectKeys = Object.keys(studentObject);
+
+//values of an object
+let studentObjectValues = Object.values(studentObject);
+
+//keys and values of an object
+let studentObjectKV = Object.entries(studentObject);
+
+console.log(studentObjectKeys); //array of keys
+console.log(studentObjectValues); //array of values
+console.log(studentObjectKV); //array of arrays of key-value pairs
+
+studentObjectKeys.forEach(function(key){
+    console.log(key); //name 1st run
+    // console.log(key) //admission number 2nd run
+    // console.log(key) //course 3rd run
+
+});
+
+studentObjectValues.forEach(function(value){
+    console.log(value); //Fidel Omondi 1st run
+});
+
+studentObjectKV.forEach(function(kv){
+    console.log(kv[0], kv[1]); //name Fidel Omondi 1st run
+});
+
+//Document Object Model (DOM)
+
+console.log(document);
+console.log(typeof (document)); //object
+
+//Accessing elements from our page
+let heading = document.getElementById ('mainHeading');
+let form_row = document.getElementsByClassName('form-row');
+//modern
+//querySelector returns the first matching element (singular)
+let interactive_lab_section = document.querySelector('#interactive-lab');
+let form_row_v2 = document.querySelectorAll('.form-row');
+let interactive_lab_paragraph = document.querySelector('#interactive-lab p');
+
+//querySelectorAll - returns all matching
+let sections = document.querySelectorAll('section');
+
+console.log('=== DOM Access things from the page===');
+console.log(heading);
+console.log(form_row);
+console.log(interactive_lab_paragraph);
+console.log(interactive_lab_paragraph.textContent);
+console.log(sections);
