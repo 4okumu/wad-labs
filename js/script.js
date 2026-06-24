@@ -35,14 +35,14 @@ console.log('const: ', university);
 
 //block - in between curly braces {}
 if(true){
-    var age = 20;
-    let grade = "A";
-    const subject = "Chemistry";
+var age = 20;
+let grade = "A";
+const subject = "Chemistry";
 
-    console.log('----Inside block----');
-    console.log('var ', age);
-    console.log('let ', grade);
-    console.log('const ', subject);
+console.log('----Inside block----');
+console.log('var ', age);
+console.log('let ', grade);
+console.log('const ', subject);
 }
 
 console.log('----Outside the block----');
@@ -64,35 +64,35 @@ console.log('var ', age);
  * @returns number
  */
 function calculateArea(width, height){
-    let area = 0;
-    //someone has provided a width and height
-    if(width == null && height == null){
-        console.error('You must provide a width and height!');
-        //return;
-    }else if(width == null){
-        console.error('You must provide a width!');
-        //return;
-    }else if(height == null){
-        console.error('You must provide a height!');
-        //return;
-    } else {
-        area = width * height;
-        
-    }
-    return area;
-    //printing out and returning are not the same
-    //console.log('Function calculateArea');
+let area = 0;
+//someone has provided a width and height
+if(width == null && height == null){
+    console.error('You must provide a width and height!');
+    //return;
+}else if(width == null){
+    console.error('You must provide a width!');
+    //return;
+}else if(height == null){
+    console.error('You must provide a height!');
+    //return;
+} else {
+    area = width * height;
+    
+}
+return area;
+//printing out and returning are not the same
+//console.log('Function calculateArea');
 }
 
 //2. Function expression
 const calculateAreaOfCircle = function(radius){
-    return Math.PI * radius * radius;
+return Math.PI * radius * radius;
 }    
 console.log('The circle with radius 7.6 has an area of: ', calculateAreaOfCircle(7.6));
 
 //3. Arrow function
 const  calculateAreaOfTriangle = (base, height) => {
-    return 0.5 * base * height;   
+return 0.5 * base * height;   
 }
 console.log ('The triangle with base 5 and height 10 has an area of: ', calculateAreaOfTriangle(7, 15));
 //call it
@@ -121,10 +121,10 @@ console.log(scores[1]);//25
 console.log(scores[2]);//7
 
 let governors  = [
-    "Johnson Sakaja",
-    "Cecily Mbarire",
-    "Ann Waiguru",
-    "Anyang' Nyongo"
+"Johnson Sakaja",
+"Cecily Mbarire",
+"Ann Waiguru",
+"Anyang' Nyongo"
 ]; 
 
 console.log(governors[0]);//JS
@@ -132,9 +132,9 @@ console.log(governors[3]);//AN
 //n-d arrays
 // (2d)
 let senators = [
-    [1, "Mohammed Faki", "ODM"],
-    [2, "Issa Juma", "ODM"],
-    [3, "Steward Madzayo", "ODM"]
+[1, "Mohammed Faki", "ODM"],
+[2, "Issa Juma", "ODM"],
+[3, "Steward Madzayo", "ODM"]
 ];
 //print out Mohammed Faki
 console.log(senators[0][1]);//Mohammed Faki
@@ -148,21 +148,21 @@ console.log(senators[2][2]);//ODM
 
 //3D
 let sample_3d = [
-    ["one",
-        ["two"]
-    ],
-    ["three",
-        ["four"]
-    ],
+["one",
+    ["two"]
+],
+["three",
+    ["four"]
+],
 ];
 
 //size or length of an array
 //Kenya has b governors
 console.log('Kenya has ', governors.length, 
-    ' governors');
+' governors');
 //Kenya has c senators
 console.log('Kenya has ', senators.length, 
-    ' senators');
+' senators');
 
 // map
 let double_scores = scores.map(score => score * 2);
@@ -173,30 +173,30 @@ console.log(scores_above_30);
 
 //loop
 governors.forEach(function(governor){
-    console.log(governor);
+console.log(governor);
 });
 
 senators.forEach(function(senator_array){
-    console.log(senator_array[1]); //names
+console.log(senator_array[1]); //names
 
 });
 
 //@TODD: Objects
 let studentObject = {
-    name: "Fidel Omondi",
-    "admission number": 1,
-    course: "BBIT",
-    group: "2B",
-    gender: "Male",
-    fees_paid: true,
-    unit: "Web Application Development",
-    attendance: 20, //number of hours attended in the unit so far 
-    updateAttendance: function(){
-        this.attendance = this.attendance + 1;
-    },
-    clubs: [
-        'sumg', 'drama', 'aisec', 'mental health club'
-    ]
+name: "Fidel Omondi",
+"admission number": 1,
+course: "BBIT",
+group: "2B",
+gender: "Male",
+fees_paid: true,
+unit: "Web Application Development",
+attendance: 20, //number of hours attended in the unit so far 
+updateAttendance: function(){
+    this.attendance = this.attendance + 1;
+},
+clubs: [
+    'sumg', 'drama', 'aisec', 'mental health club'
+]
 }
 
 //access
@@ -229,18 +229,18 @@ console.log(studentObjectValues); //array of values
 console.log(studentObjectKV); //array of arrays of key-value pairs
 
 studentObjectKeys.forEach(function(key){
-    console.log(key); //name 1st run
-    // console.log(key) //admission number 2nd run
-    // console.log(key) //course 3rd run
+console.log(key); //name 1st run
+// console.log(key) //admission number 2nd run
+// console.log(key) //course 3rd run
 
 });
 
 studentObjectValues.forEach(function(value){
-    console.log(value); //Fidel Omondi 1st run
+console.log(value); //Fidel Omondi 1st run
 });
 
 studentObjectKV.forEach(function(kv){
-    console.log(kv[0], kv[1]); //name Fidel Omondi 1st run
+console.log(kv[0], kv[1]); //name Fidel Omondi 1st run
 });
 
 //Document Object Model (DOM)
@@ -266,3 +266,77 @@ console.log(form_row);
 console.log(interactive_lab_paragraph);
 console.log(interactive_lab_paragraph.textContent);
 console.log(sections);
+
+console.log("==== DOM Update 'things' on the page ====");
+interactive_lab_paragraph.textContent = "Text Changed!";
+
+let previewImage = document.querySelector("img");
+previewImage.setAttribute("title", "New Image Title");
+console.log(previewImage);
+
+//we can change the css
+interactive_lab_paragraph.style.color = "green";
+
+
+console.log("==== Handling events on the page ====");
+//case 1 - click
+//la) get the element from our page via the dom(document)
+let changeTextBtn = document.querySelector('#changeTextBtn');
+//lb) attach an eventlistener to the element a.k.a handle
+//   the event
+changeTextBtn.addEventListener('click', function(event){
+//lc) do something
+console.log("Someone clicked me!");
+let demoText = documeent.querySelector('#demoText');
+demoText.textContent = "I have been changed coz you clicked";
+});
+
+//case 2 - highlighting sections on click
+let highlightSectionsBtn = document.querySelector("#highlightSectionsBtn");
+let allSections = document.querySelectorAll("section");
+
+highlightSectionsBtn.addEventListener("click", event =>{
+    //function body a.k.a what  happens when the button is clicked
+    //console.log("highlight sections button clicked");
+    //console.log(allSections);
+
+    allSections.forEach(section => {
+        section.classList.toggle("section-highlight");
+    }); 
+});
+
+//case 3 - greetings
+let nameInput = document.querySelector("#nameInput"); //textbox
+let nameOutput = document.querySelector("#nameOutput"); //paragraph
+//when someone enters a name (input)
+nameInput.addEventListener("input", event => {
+    //console.log("typing...");
+    nameOutput.textContent = "Hello " + nameInput.value + "!";
+});
+
+//case 4 - character counter
+let commentInput = document.querySelector("#commentInput"); //textarea
+let charCount = document.querySelector("#charCount"); //paragraph
+
+commentInput.addEventListener("input", event =>{
+    let totalChars = commentInput.value.length; //number of characters typed into the textarea
+    charCount.textContent = "Characters: " +totalChars;
+
+    //@TODO - modify this to count the number of words instead 
+});
+
+//case 5 - keyboard event
+let keyOutput = document.querySelector("#keyOutput"); //paragraph
+document.addEventListener("keydown", event => {
+    keyOutput.textContent = "You pressed:" + event.key;
+});
+
+//case 6 - adding items to a list
+let wishlistInput = document.querySelector("#wishlistInput"); //textbox
+let addWishListButton = document.querySelector("#wishlistForm button"); //add button
+let wishlistItems = document.querySelector("#wishlistItems"); // Unordered List (UL) 
+
+addWishListButton.addEventListener("click", event => {
+    event.preventDefault(); //stop the form from being submitted
+    console.log("You typed:" + wishlistInput.value);
+});
